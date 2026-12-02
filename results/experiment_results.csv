@@ -1,0 +1,6 @@
+pattern,total,perceptron_correct,perceptron_incorrect,perceptron_accuracy,two_bit_correct,two_bit_incorrect,two_bit_accuracy
+Always Taken,24,24,0,100.0,24,0,100.0
+Always Not Taken,24,23,1,95.83333333333333,23,1,95.83333333333333
+Alternating,24,23,1,95.83333333333333,12,12,50.0
+Loop Pattern,25,17,8,68.0,20,5,80.0
+Mixed Pattern,24,13,11,54.166666666666664,8,16,33.333333333333336
